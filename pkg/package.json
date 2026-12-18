@@ -1,0 +1,15 @@
+{
+  "name": "skani-browser",
+  "type": "module",
+  "version": "0.1.0",
+  "files": [
+    "skani_browser_bg.wasm",
+    "skani_browser.js",
+    "skani_browser.d.ts"
+  ],
+  "main": "skani_browser.js",
+  "types": "skani_browser.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
